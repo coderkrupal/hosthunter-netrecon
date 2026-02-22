@@ -1,0 +1,85 @@
+[
+    {
+        "host": "66.116.199.81",
+        "open_ports": [
+            {
+                "port": 21,
+                "status": "open",
+                "banner": "220---------- Welcome to Pure-FTPd [privsep] [TLS] ----------\r\n220-You are user number 2 of 50 allowed.\r\n220-Local time is now 13:33. Server port: 21.\r\n220-This is a private system - No anonymous login\r\n220-IPv6 connections are also welcome on this server.\r\n220 You will be disconnected after 15 minutes of inactivity.\r\n",
+                "service": "FTP Server"
+            },
+            {
+                "port": 22,
+                "status": "open",
+                "banner": "SSH-2.0-OpenSSH_8.7\r\n",
+                "service": "OpenSSH"
+            },
+            {
+                "port": 25,
+                "status": "open",
+                "banner": null,
+                "service": "unknown"
+            },
+            {
+                "port": 53,
+                "status": "open",
+                "banner": null,
+                "service": "unknown"
+            },
+            {
+                "port": 80,
+                "status": "open",
+                "banner": "HTTP/1.1 200 OK\r\nDate: Sun, 22 Feb 2026 08:03:21 GMT\r\nServer: Apache\r\nLast-Modified: Wed, 07 Jan 2026 01:03:59 GMT\r\nAccept-Ranges: bytes\r\nContent-Length: 163\r\nCache-Control: no-cache, no-store, must-revalidate\r\nPragma: no-cache\r\nExpires: 0\r\nContent-Type: text/html\r\n\r\n",
+                "service": "Apache HTTP Server"
+            },
+            {
+                "port": 110,
+                "status": "open",
+                "banner": "+OK Dovecot ready.\r\n",
+                "service": "unknown"
+            },
+            {
+                "port": 111,
+                "status": "open",
+                "banner": null,
+                "service": "unknown"
+            },
+            {
+                "port": 143,
+                "status": "open",
+                "banner": "* OK [CAPABILITY IMAP4rev1 SASL-IR LOGIN-REFERRALS ID ENABLE IDLE NAMESPACE LITERAL+ STARTTLS AUTH=PLAIN AUTH=LOGIN] Dovecot ready.\r\n",
+                "service": "unknown"
+            },
+            {
+                "port": 443,
+                "status": "open",
+                "banner": "\u0015\u0003\u0003\u0000\u0002\u0002\u0016",
+                "service": "unknown"
+            },
+            {
+                "port": 465,
+                "status": "open",
+                "banner": "\u0015\u0003\u0003\u0000\u0002\u0002\u0016",
+                "service": "unknown"
+            },
+            {
+                "port": 587,
+                "status": "open",
+                "banner": "220-host.infinitycloud.in ESMTP Exim 4.96.2 #2 Sun, 22 Feb 2026 13:33:26 +0530 \r\n220-We do not authorize the use of this system to transport unsolicited, \r\n220 and/or bulk e-mail.\r\n500 unrecognized command\r\n500 unrecognized command\r\n500 unrecognized command\r\n",
+                "service": "unknown"
+            },
+            {
+                "port": 993,
+                "status": "open",
+                "banner": "",
+                "service": "unknown"
+            },
+            {
+                "port": 995,
+                "status": "open",
+                "banner": "",
+                "service": "unknown"
+            }
+        ]
+    }
+]
